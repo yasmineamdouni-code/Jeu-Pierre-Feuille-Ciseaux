@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeu Pierre Feuille Ciseaux contre l'ordinateur.">
+  <title>Shifumi | Pierre · Feuille · Ciseaux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <div class="brand">SHIFUMI<span>.</span></div>
+      <p>Un classique. Un duel. À toi de jouer.</p>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score">
+        <span>VOUS</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <div class="versus">VS</div>
+      <div class="score">
+        <span>ORDINATEUR</span>
+        <strong id="computer-score">0</strong>
+      </div>
+    </section>
+
+    <section class="arena">
+      <p class="eyebrow">FAITES VOTRE CHOIX</p>
+
+      <div class="choices">
+        <button class="choice" data-choice="rock" aria-label="Choisir pierre">
+          <span>✊</span>
+          <small>PIERRE</small>
+        </button>
+        <button class="choice" data-choice="paper" aria-label="Choisir feuille">
+          <span>✋</span>
+          <small>FEUILLE</small>
+        </button>
+        <button class="choice" data-choice="scissors" aria-label="Choisir ciseaux">
+          <span>✌️</span>
+          <small>Ciseaux</small>
+        </button>
+      </div>
+
+      <div class="battle">
+        <div>
+          <span>VOUS</span>
+          <strong id="player-pick">?</strong>
+        </div>
+        <div class="battle-message">
+          <strong id="round-result">Prêt·e ?</strong>
+          <small id="round-detail">Choisissez une main pour commencer.</small>
+        </div>
+        <div>
+          <span>ORDINATEUR</span>
+          <strong id="computer-pick">?</strong>
+        </div>
+      </div>
+
+      <div class="match-status" id="match-status" aria-live="polite">
+        Première équipe à 5 points remporte la partie.
+      </div>
+
+      <button id="reset" class="reset">↻ Réinitialiser la partie</button>
+    </section>
+
+    <section class="history">
+      <div class="history-heading">
+        <h2>Historique des manches</h2>
+        <span id="round-count">0 manche</span>
+      </div>
+      <ol id="history-list">
+        <li class="empty-history">Vos résultats apparaîtront ici.</li>
+      </ol>
+    </section>
+
+    <footer>© 2026 · Mini-projet Programmation Web</footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
